@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Volume2, VolumeX, Copy, Check, ExternalLink, AlertTriangle, ShieldCheck, Sparkles, BookOpen } from 'lucide-react';
 import { ShilpaMessage } from '../../types/shilpa';
-import logoImg from '../../assets/logo.jpg';
+const logoImg = '/favicon.png'
 
 interface ShilpaMessageBubbleProps {
   message: ShilpaMessage;
