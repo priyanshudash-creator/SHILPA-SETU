@@ -20,7 +20,7 @@ import {
 import { useCartWishlist } from '../../context/CartWishlistContext'
 import { useShilpa } from '../../context/ShilpaContext'
 import { MOCK_PRODUCTS } from '../../data/mockData'
-import logoImg from '../../assets/logo.jpg'
+const logoImg = '/favicon.png'
 import { getUserSession, getInitials, UserProfile } from '../../utils/userAuth'
 
 export const Navbar: React.FC = () => {
