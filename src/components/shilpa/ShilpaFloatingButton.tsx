@@ -1,7 +1,7 @@
 import React from 'react';
 import { Sparkles } from 'lucide-react';
 import { useShilpa } from '../../context/ShilpaContext';
-import logoImg from '../../assets/logo.jpg';
+const logoImg = '/favicon.png'
 
 export const ShilpaFloatingButton: React.FC = () => {
   const { toggleShilpa, isOpen, activeArtifact } = useShilpa();
