@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { Compass, Box, ShoppingCart, Sparkles, Home } from 'lucide-react'
 import { useCartWishlist } from '../../context/CartWishlistContext'
 import { useShilpa } from '../../context/ShilpaContext'
-import logoImg from '../../assets/logo.jpg'
+const logoImg = '/favicon.png'
 
 export const MobileBottomNav: React.FC = () => {
   const location = useLocation()
