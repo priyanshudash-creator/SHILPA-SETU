@@ -27,7 +27,7 @@ import {
   setCustomGroqApiKey 
 } from '../../services/shilpaApi';
 import { ShilpaArtifactContext } from '../../types/shilpa';
-import logoImg from '../../assets/logo.jpg';
+const logoImg = '/favicon.png'
 
 export const ShilpaChatDrawer: React.FC = () => {
   const {
