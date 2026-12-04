@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { Heart, ShieldCheck, Box, Compass, Sparkles } from 'lucide-react'
-import logoImg from '../../assets/logo.jpg'
+const logoImg = '/favicon.png'
 
 export const Footer: React.FC = () => {
   return (
